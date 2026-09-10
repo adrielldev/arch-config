@@ -1,10 +1,19 @@
-
 hl.monitor({
     output   = "",
     mode     = "preferred",
     position = "auto",
     scale    = "auto",
 })
+hl.monitor({
+    output   = "HDMI-A-1",
+    mode     = "1920x1080@60",
+    position = "0x0",
+    scale    = 1,
+    mirror   = "eDP-1",
+})
+
+
+
 
 ---------------------
 ---- MY PROGRAMS ----
@@ -21,6 +30,8 @@ local menu        = "rofi -show drun"
 hl.on("hyprland.start", function () 
   hl.exec_cmd(terminal)
   hl.exec_cmd("waybar & hyprpaper")
+  hl.exec_cmd("mako &")
+  hl.exec_cmd("~/.config/bt-playlist-mode/run.sh &")
 end)
 
 
