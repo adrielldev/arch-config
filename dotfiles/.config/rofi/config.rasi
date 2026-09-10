@@ -6,18 +6,18 @@
 
 /* global settings and color variables */
 * {
-   maincolor:        #F4692E;
-   highlight:        bold #F4692E;
-   urgentcolor:      #e53714;
+   maincolor:        #88c0d0;
+   highlight:        bold #88c0d0;
+   urgentcolor:      #bf616a;
 
-   fgwhite:          #cfcfcf;
-   blackdarkest:     #1d1d1d;
-   blackwidget:      #262626;
-   blackentry:       #292929;
-   blackselect:      #303030;
-   darkgray:         #848484;
-   scrollbarcolor:   #505050;
-   font: "DejaVu Sans Mono Regular 14";
+   fgwhite:          #d8dee9;
+   blackdarkest:     #2e3440;
+   blackwidget:      #3b4252;
+   blackentry:       #434c5e;
+   blackselect:      #4c566a;
+   darkgray:         #d8dee9;
+   scrollbarcolor:   #4c566a;
+   font: "JetBrainsMono Nerd Font Regular 14";
    background-color: @blackdarkest;
 }
 
@@ -27,7 +27,7 @@ window {
    location: north;
    y-offset: 20%;
    border-radius: 15px;
-   border-color: #FFFFFF;
+   border-color: #88c0d0;
    border: 3px;
 }
 

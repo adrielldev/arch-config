@@ -45,8 +45,20 @@ Cada branch representa um "rice" (tema) completo que você pode trocar facilment
 | 🖥️ Terminal | [Kitty](https://sw.kovidgoyal.net/kitty/) | `dotfiles/.config/kitty/kitty.conf` |
 | 🔒 Lock screen | [Hyprlock](https://github.com/hyprwm/hyprlock) | `dotfiles/.config/hypr/hyprlock.conf` |
 | 🖼️ Wallpaper | [Hyprpaper](https://github.com/hyprwm/hyprpaper) | `dotfiles/.config/hypr/hyprpaper.conf` |
-| 🔔 Notificações | [Mako](https://github.com/emersion/mako) | autostart via hyprland |
+| 🔔 Notificações | [Mako](https://github.com/emersion/mako) | `dotfiles/.config/mako/config` |
 | ✂️ Screenshots | [Grim](https://sr.ht/~emersion/grim/) + [Slurp](https://github.com/flrnd/slurp) + [Swappy](https://github.com/jtheoof/swappy) | `dotfiles/.config/swappy/config` |
+
+---
+
+## 🖼️ Wallpapers
+
+Wallpapers inclusos ficam em [`wallpapers/`](wallpapers/).
+
+| Preview | Arquivo | Fonte |
+|---------|---------|-------|
+| `wallpapers/nord-arch.png` | Nord Arch logo | [dxnst/nord-backgrounds](https://github.com/dxnst/nord-backgrounds) (CC BY-SA 2.0) |
+
+> 🎨 Para trocar: edite `dotfiles/.config/hypr/hyprpaper.conf` e aponte pro caminho do seu wallpaper.
 
 ---
 
@@ -112,7 +124,9 @@ arch-config/
 │       ├── waybar/        # config.jsonc, style.css, launch.sh
 │       ├── rofi/          # config.rasi
 │       ├── kitty/         # kitty.conf
+│       ├── mako/          # config (notificações)
 │       └── swappy/        # config
+├── wallpapers/            # wallpapers inclusos
 └── images/                # screenshots
 ```
 

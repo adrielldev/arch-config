@@ -50,14 +50,14 @@ hl.env("HYPRCURSOR_SIZE", "24")
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 hl.config({
     general = {
-        gaps_in  = 5,
-        gaps_out = 20,
+        gaps_in  = 6,
+        gaps_out = 24,
 
         border_size = 2,
 
         col = {
-            active_border   = { colors = {"rgb(ffffff)"}, angle = 45 },
-            inactive_border = "rgb(F4692E)",
+            active_border   = { colors = {"rgb(88c0d0)", "rgb(5e81ac)"}, angle = 45 },
+            inactive_border = "rgb(3b4252)",
         },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -81,7 +81,7 @@ hl.config({
             enabled      = true,
             range        = 10,
             render_power = 3,
-            color        = 0xee1a1a1a,
+            color        = 0xaa2e3440,
         },
 
         blur = {
