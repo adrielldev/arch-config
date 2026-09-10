@@ -1,0 +1,50 @@
+/* Nord Dark refinements for spicetify */
+:root {
+    --nord-frost: #88c0d0;
+    --nord-frost-dim: #81a1c1;
+    --nord-aurora-red: #bf616a;
+}
+
+/* rounded cards, subtle */
+.main-card-card,
+.main-entityHeader-backgroundColor,
+.main-topBar-background,
+.Root__top-container,
+.main-home-homeHeader {
+    border-radius: 8px;
+}
+
+/* green accent -> frost */
+.main-playButton-PlayButton,
+.main-playButton-play,
+button.buttonGreen,
+.main-skipForwardButton-button,
+.main-skipBackButton-button {
+    --background-base: var(--nord-frost) !important;
+    --background-highlight: var(--nord-frost) !important;
+}
+
+/* progress bar frost */
+.ProgressBar__progressBar {
+    --fg-color: var(--nord-frost) !important;
+}
+
+/* hearts/likes use aurora red instead of green */
+.main-addButton-button.addItemStateAdded,
+.main-addButton-button.addItemStateAdded:hover {
+    color: var(--nord-aurora-red) !important;
+}
+
+/* subtle hover on clickable rows */
+.main-trackList-trackListRow:hover,
+.main-entityHeader-metaData:hover {
+    background-color: rgba(136, 192, 208, 0.06) !important;
+}
+
+/* scrollbars frost */
+::-webkit-scrollbar-thumb {
+    background-color: var(--nord-frost) !important;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--nord-frost-dim) !important;
+}
