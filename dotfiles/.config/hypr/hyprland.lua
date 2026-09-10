@@ -296,6 +296,18 @@ hl.window_rule({
     float = true,
 })
 
+----------------------
+---- LAYER RULES ----
+----------------------
+
+-- Glassmorphism na waybar (barra translúcida com blur)
+hl.layer_rule({
+    name         = "waybar-blur",
+    match        = { namespace = "waybar" },
+    blur         = true,
+    ignore_alpha = 0.2,
+})
+
 
 
 -- Lock

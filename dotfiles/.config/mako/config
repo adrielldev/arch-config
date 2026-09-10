@@ -1,35 +1,36 @@
-[global]
-font=JetBrainsMono Nerd Font 12
-background-color=#2e3440e6
-text-color=#d8dee9
+font=JetBrainsMono Nerd Font 11
+background-color=#2e3440ee
+text-color=#eceff4
 border-color=#88c0d0
 border-radius=10
 border-size=2
-padding=12
-margin=12
-width=360
+padding=10
+margin=8
+width=330
 height=100
 icons=1
-max-icon-size=48
 icon-path=/usr/share/icons/Adwaita
+max-icon-size=40
 default-timeout=5000
 ignore-timeout=0
 anchor=top-right
 layer=overlay
-visibility=default
-group-by=app-name
-sort-by=time
-mode=normal
+progress-color=#88c0d0
+markup=1
+actions=1
 
 [urgency=low]
-background-color=#2e3440e6
-border-color=#434c5e
+background-color=#2e3440ee
+border-color=#4c566a
+text-color=#d8dee9
 
 [urgency=normal]
-background-color=#2e3440e6
+background-color=#3b4252ee
 border-color=#88c0d0
+text-color=#eceff4
 
 [urgency=critical]
-background-color=#2e3440
+background-color=#3b4252ee
 border-color=#bf616a
+text-color=#eceff4
 default-timeout=0
