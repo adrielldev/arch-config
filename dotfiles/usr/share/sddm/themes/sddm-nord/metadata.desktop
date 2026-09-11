@@ -1,0 +1,10 @@
+[SddmGreeterTheme]
+Name=SDDM Nord
+Description=Nord Dark theme do SDDM
+Author=Zeit / Adrieldev
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=sddm-nord
+Theme-API=2.11

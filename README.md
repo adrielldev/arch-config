@@ -8,6 +8,7 @@ Personal dotfiles for my **Arch Linux** + **Hyprland** setup — window manager,
 ![Waybar](https://img.shields.io/badge/Bar-Waybar-88c0d0?style=for-the-badge)
 ![Rofi](https://img.shields.io/badge/Launcher-Rofi-5e81ac?style=for-the-badge)
 ![Kitty](https://img.shields.io/badge/Terminal-Kitty-8fbcbb?style=for-the-badge)
+![SDDM](https://img.shields.io/badge/Login-SDDM-88c0d0?style=for-the-badge)
 ![Lua](https://img.shields.io/badge/Config-Lua-a3be8c?style=for-the-badge)
 
 </div>
@@ -43,6 +44,7 @@ Cada branch representa um "rice" (tema) completo que você pode trocar facilment
 | 📊 Barra | [Waybar](https://github.com/Alexays/Waybar) | `dotfiles/.config/waybar/` |
 | 🚀 Launcher | [Rofi](https://github.com/davatorium/rofi) | `dotfiles/.config/rofi/config.rasi` |
 | 🖥️ Terminal | [Kitty](https://sw.kovidgoyal.net/kitty/) | `dotfiles/.config/kitty/kitty.conf` |
+| 🔑 Login | [SDDM](https://github.com/sddm/sddm) | `dotfiles/usr/share/sddm/themes/sddm-nord` |
 | 🔒 Lock screen | [Hyprlock](https://github.com/hyprwm/hyprlock) | `dotfiles/.config/hypr/hyprlock.conf` |
 | 🖼️ Wallpaper | [Hyprpaper](https://github.com/hyprwm/hyprpaper) | `dotfiles/.config/hypr/hyprpaper.conf` |
 | 🔔 Notificações | [Mako](https://github.com/emersion/mako) | `dotfiles/.config/mako/config` |
@@ -99,8 +101,19 @@ git checkout nord-rice   # ex: Nord Dark
 
 # 3. Link os dotfiles para ~/
 stow -d dotfiles -t ~ .
+```
 
-# 4. Log out e entre de novo no Hyprland
+# 4. (Opcional) Tema do SDDM (login Nord)
+
+O tema vive em `usr/share/sddm/themes/sddm-nord`. Ele precisa ser instalado como root
+(com `cp`, não `stow`, pois o processo do SDDM roda com o usuário `sddm`,
+que não tem acesso a `~/`):
+
+```bash
+sudo cp -r dotfiles/usr/share/sddm/themes/sddm-nord /usr/share/sddm/themes/
+sudo sed -i 's/^Current=.*/Current=sddm-nord/' /etc/sddm.conf.d/sddm.conf
+
+# 5. Log out e entre de novo no Hyprland
 ```
 
 ### Dependências principais
@@ -108,7 +121,7 @@ stow -d dotfiles -t ~ .
 ```
 hyprland hyprlock hyprpaper waybar rofi kitty mako
 grim slurp swappy thunar playerctl brightnessctl
-pavucontrol wireplumber pipewire
+pavucontrol wireplumber pipewire sddm
 ```
 
 ---
@@ -126,8 +139,9 @@ arch-config/
 │       ├── kitty/         # kitty.conf
 │       ├── mako/          # config (notificações)
 │       └── swappy/        # config
-├── wallpapers/            # wallpapers inclusos
-└── images/                # screenshots
+├── usr/share/sddm/       # tema Nord do SDDM (login)
+├── wallpapers/           # wallpapers inclusos
+└── images/               # screenshots
 ```
 
 ---
